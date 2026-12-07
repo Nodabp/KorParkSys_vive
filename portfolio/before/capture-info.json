@@ -1,0 +1,32 @@
+{
+  "source": "https://github.com/Nodabp/koreaitParkingSystem/tree/main",
+  "capturedAt": "2026-12-07T13:54:10.876Z",
+  "timezone": "Asia/Seoul",
+  "viewport": {
+    "devicePixelRatio": 1,
+    "height": 891,
+    "width": 781
+  },
+  "format": "JPEG",
+  "fullPage": true,
+  "applicationSourceChanged": false,
+  "fixture": "tools/baseline/demo-data.sql",
+  "screenshots": [
+    "01-login.jpg",
+    "02-dashboard.jpg",
+    "03-entry.jpg",
+    "04-exit.jpg",
+    "05-discount.jpg",
+    "06-members.jpg",
+    "07-pricing.jpg",
+    "08-search.jpg"
+  ],
+  "captureOverrides": {
+    "01-login.jpg": {
+      "fullPage": false
+    },
+    "08-search.jpg": {
+      "fullPage": false
+    }
+  }
+}

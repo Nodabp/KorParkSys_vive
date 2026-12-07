@@ -1,0 +1,1386 @@
+{
+  "checkedOn": "2026-12-07",
+  "repository": "Nodabp/koreaitParkingSystem",
+  "ref": "main",
+  "head": "256bbf5f01c4fad08e8e1e1042f29b5b66980c73",
+  "scope": "All commits reachable from the recorded main head; excludes branch-only commits; metadata only, no patches or credentials.",
+  "commits": [
+    {
+      "sha": "256bbf5f01c4fad08e8e1e1042f29b5b66980c73",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/256bbf5f01c4fad08e8e1e1042f29b5b66980c73",
+      "authorName": "LeeByeongMin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2026-11-28T07:58:23Z",
+      "committedAt": "2026-11-28T07:58:23Z",
+      "title": "docs: add setup and public source guidance",
+      "parents": [
+        "929fd2ff2247451004dbee0941281093c789d56f"
+      ]
+    },
+    {
+      "sha": "929fd2ff2247451004dbee0941281093c789d56f",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/929fd2ff2247451004dbee0941281093c789d56f",
+      "authorName": "Repository security cleanup",
+      "githubLogin": "noreply",
+      "authoredAt": "2026-11-28T07:09:34Z",
+      "committedAt": "2026-11-28T07:09:34Z",
+      "title": "Document environment configuration and ignore local credentials",
+      "parents": [
+        "b093db1d9cd5e23d7dfff9696d640ba3d4919d85"
+      ]
+    },
+    {
+      "sha": "b093db1d9cd5e23d7dfff9696d640ba3d4919d85",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/b093db1d9cd5e23d7dfff9696d640ba3d4919d85",
+      "authorName": "LeeByeongMin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-09-08T03:05:52Z",
+      "committedAt": "2025-09-08T03:05:52Z",
+      "title": "Create README.md",
+      "parents": [
+        "2e9ca7fee04a4c765ae5e8fceb2d7dff7c0d21b3"
+      ]
+    },
+    {
+      "sha": "2e9ca7fee04a4c765ae5e8fceb2d7dff7c0d21b3",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2e9ca7fee04a4c765ae5e8fceb2d7dff7c0d21b3",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-09-04T08:03:56Z",
+      "committedAt": "2025-09-04T08:03:56Z",
+      "title": "민감정보 제외",
+      "parents": [
+        "a7d377c774ff38a3358116c9a4b4805b5d9f4115"
+      ]
+    },
+    {
+      "sha": "a7d377c774ff38a3358116c9a4b4805b5d9f4115",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a7d377c774ff38a3358116c9a4b4805b5d9f4115",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-09-04T08:03:35Z",
+      "committedAt": "2025-09-04T08:03:35Z",
+      "title": "민감정보 제외",
+      "parents": [
+        "427177196e4caa85a16a5316a5bcc7d5c8d5d691"
+      ]
+    },
+    {
+      "sha": "427177196e4caa85a16a5316a5bcc7d5c8d5d691",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/427177196e4caa85a16a5316a5bcc7d5c8d5d691",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-09-04T06:04:22Z",
+      "committedAt": "2025-09-04T06:04:22Z",
+      "title": "민감정보 제외",
+      "parents": [
+        "c760ede21d348af3f99302431a45d0f828d2b6cf"
+      ]
+    },
+    {
+      "sha": "c760ede21d348af3f99302431a45d0f828d2b6cf",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/c760ede21d348af3f99302431a45d0f828d2b6cf",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-11T01:07:34Z",
+      "committedAt": "2025-07-11T01:07:34Z",
+      "title": "bug collect 0711 KDH SEARCH UP",
+      "parents": [
+        "e7c70b01ad0d61b52483f50812c84fe0b83d987c"
+      ]
+    },
+    {
+      "sha": "e7c70b01ad0d61b52483f50812c84fe0b83d987c",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e7c70b01ad0d61b52483f50812c84fe0b83d987c",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-11T00:50:40Z",
+      "committedAt": "2025-07-11T00:50:40Z",
+      "title": "Merge remote-tracking branch 'origin/main'",
+      "parents": [
+        "b0445355c28b8dcf1e2fa0c6282b00c2c8e1544d",
+        "801673a026980edd5426ad437e8341de2774f6e9"
+      ]
+    },
+    {
+      "sha": "801673a026980edd5426ad437e8341de2774f6e9",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/801673a026980edd5426ad437e8341de2774f6e9",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-11T00:37:17Z",
+      "committedAt": "2025-07-11T00:37:17Z",
+      "title": "250711",
+      "parents": [
+        "88e4f2a9e4490b7169655ac9cb111b8034cd658c"
+      ]
+    },
+    {
+      "sha": "b0445355c28b8dcf1e2fa0c6282b00c2c8e1544d",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/b0445355c28b8dcf1e2fa0c6282b00c2c8e1544d",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-11T00:28:24Z",
+      "committedAt": "2025-07-11T00:28:24Z",
+      "title": "bug collect 0711",
+      "parents": [
+        "630d02d6e5c2cb265c31c43421bac9dbac011858"
+      ]
+    },
+    {
+      "sha": "88e4f2a9e4490b7169655ac9cb111b8034cd658c",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/88e4f2a9e4490b7169655ac9cb111b8034cd658c",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-11T00:25:34Z",
+      "committedAt": "2025-07-11T00:25:34Z",
+      "title": "250711",
+      "parents": [
+        "630d02d6e5c2cb265c31c43421bac9dbac011858"
+      ]
+    },
+    {
+      "sha": "630d02d6e5c2cb265c31c43421bac9dbac011858",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/630d02d6e5c2cb265c31c43421bac9dbac011858",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-10T11:54:14Z",
+      "committedAt": "2025-07-10T11:54:14Z",
+      "title": "set 6",
+      "parents": [
+        "66746da28f4ec05febbff2fc178bb5e6ccb19bb3"
+      ]
+    },
+    {
+      "sha": "66746da28f4ec05febbff2fc178bb5e6ccb19bb3",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/66746da28f4ec05febbff2fc178bb5e6ccb19bb3",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-10T11:17:57Z",
+      "committedAt": "2025-07-10T11:17:57Z",
+      "title": "set 2",
+      "parents": [
+        "a971ce2243f481eb57dedf5423fa3320081ad39f"
+      ]
+    },
+    {
+      "sha": "a971ce2243f481eb57dedf5423fa3320081ad39f",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a971ce2243f481eb57dedf5423fa3320081ad39f",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-10T11:06:54Z",
+      "committedAt": "2025-07-10T11:06:54Z",
+      "title": "set 2",
+      "parents": [
+        "3e732c71f0f64dc271e2a7a02021db07f175fe5f"
+      ]
+    },
+    {
+      "sha": "3e732c71f0f64dc271e2a7a02021db07f175fe5f",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/3e732c71f0f64dc271e2a7a02021db07f175fe5f",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-10T08:19:10Z",
+      "committedAt": "2025-07-10T08:19:10Z",
+      "title": "Merge remote-tracking branch 'origin/main'",
+      "parents": [
+        "6b2308a79dcb3acf4993f351cc81b2cbc1a4adea",
+        "9fd2c22f7a035eaf35758adde386016acb6430bf"
+      ]
+    },
+    {
+      "sha": "6b2308a79dcb3acf4993f351cc81b2cbc1a4adea",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/6b2308a79dcb3acf4993f351cc81b2cbc1a4adea",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-10T08:18:55Z",
+      "committedAt": "2025-07-10T08:18:55Z",
+      "title": "250710",
+      "parents": [
+        "e8fc3997f8c91ab8593d313523d3ab4054fc3b21"
+      ]
+    },
+    {
+      "sha": "9fd2c22f7a035eaf35758adde386016acb6430bf",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/9fd2c22f7a035eaf35758adde386016acb6430bf",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-10T03:45:41Z",
+      "committedAt": "2025-07-10T03:45:41Z",
+      "title": "bug collect",
+      "parents": [
+        "e8fc3997f8c91ab8593d313523d3ab4054fc3b21"
+      ]
+    },
+    {
+      "sha": "e8fc3997f8c91ab8593d313523d3ab4054fc3b21",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e8fc3997f8c91ab8593d313523d3ab4054fc3b21",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-09T23:57:52Z",
+      "committedAt": "2025-07-09T23:57:52Z",
+      "title": "bug st",
+      "parents": [
+        "a7bda6d77a27d3548cfcbd95fe3ef2610de60504"
+      ]
+    },
+    {
+      "sha": "a7bda6d77a27d3548cfcbd95fe3ef2610de60504",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a7bda6d77a27d3548cfcbd95fe3ef2610de60504",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-09T23:55:17Z",
+      "committedAt": "2025-07-09T23:55:17Z",
+      "title": "bug st",
+      "parents": [
+        "c10f3a7b65e4c5babf86a365722affe568b27822"
+      ]
+    },
+    {
+      "sha": "c10f3a7b65e4c5babf86a365722affe568b27822",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/c10f3a7b65e4c5babf86a365722affe568b27822",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-09T16:14:16Z",
+      "committedAt": "2025-07-09T16:14:16Z",
+      "title": "set 2",
+      "parents": [
+        "e3bd2e236ccab2a789ad2a243b03b0bd8048dae7"
+      ]
+    },
+    {
+      "sha": "e3bd2e236ccab2a789ad2a243b03b0bd8048dae7",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e3bd2e236ccab2a789ad2a243b03b0bd8048dae7",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-09T14:56:47Z",
+      "committedAt": "2025-07-09T14:56:47Z",
+      "title": "set 1",
+      "parents": [
+        "b535476747e11f96b3c9f7a06ede6e8458ab85e2"
+      ]
+    },
+    {
+      "sha": "b535476747e11f96b3c9f7a06ede6e8458ab85e2",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/b535476747e11f96b3c9f7a06ede6e8458ab85e2",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-09T12:40:18Z",
+      "committedAt": "2025-07-09T12:40:18Z",
+      "title": "Merge branch 'kdh' into middle",
+      "parents": [
+        "f5197057b2ab310ceb732d14fb5da58152b42059",
+        "f19923f8f34dc2fd2bd5612a43d4859944aebfbd"
+      ]
+    },
+    {
+      "sha": "f19923f8f34dc2fd2bd5612a43d4859944aebfbd",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/f19923f8f34dc2fd2bd5612a43d4859944aebfbd",
+      "authorName": "kdhwan",
+      "githubLogin": "kehe12",
+      "authoredAt": "2025-07-09T08:29:31Z",
+      "committedAt": "2025-07-09T08:29:31Z",
+      "title": "20250709 완성",
+      "parents": [
+        "09100fa2f4d471bb56845e2551691af56fa2d7c6"
+      ]
+    },
+    {
+      "sha": "f5197057b2ab310ceb732d14fb5da58152b42059",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/f5197057b2ab310ceb732d14fb5da58152b42059",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-09T08:25:49Z",
+      "committedAt": "2025-07-09T08:25:49Z",
+      "title": "250709",
+      "parents": [
+        "aa15aebb623cab46f4c74242ef3a66f7d2c150e0"
+      ]
+    },
+    {
+      "sha": "aa15aebb623cab46f4c74242ef3a66f7d2c150e0",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/aa15aebb623cab46f4c74242ef3a66f7d2c150e0",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T07:59:48Z",
+      "committedAt": "2025-07-02T07:59:48Z",
+      "title": "Merge branch 'khg-2' into middle",
+      "parents": [
+        "5536dd971e5ca8c62f72926aa14a831dcc1e0fd0",
+        "6c36ea65f9863d6d6c19d157dbe2026191443f96"
+      ]
+    },
+    {
+      "sha": "6c36ea65f9863d6d6c19d157dbe2026191443f96",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/6c36ea65f9863d6d6c19d157dbe2026191443f96",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-02T07:51:03Z",
+      "committedAt": "2025-07-02T07:51:03Z",
+      "title": "250702-3",
+      "parents": [
+        "7fd5b020bd56675e4cd0e185a383930ce9576e8c"
+      ]
+    },
+    {
+      "sha": "5536dd971e5ca8c62f72926aa14a831dcc1e0fd0",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/5536dd971e5ca8c62f72926aa14a831dcc1e0fd0",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T07:47:04Z",
+      "committedAt": "2025-07-02T07:47:04Z",
+      "title": "ALL COMMIT A",
+      "parents": [
+        "09100fa2f4d471bb56845e2551691af56fa2d7c6"
+      ]
+    },
+    {
+      "sha": "09100fa2f4d471bb56845e2551691af56fa2d7c6",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/09100fa2f4d471bb56845e2551691af56fa2d7c6",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T07:30:25Z",
+      "committedAt": "2025-07-02T07:30:25Z",
+      "title": "KDH ADD",
+      "parents": [
+        "56b4a7c7f978974dc6e0c76f4d999c03d3cde648"
+      ]
+    },
+    {
+      "sha": "56b4a7c7f978974dc6e0c76f4d999c03d3cde648",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/56b4a7c7f978974dc6e0c76f4d999c03d3cde648",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T07:01:03Z",
+      "committedAt": "2025-07-02T07:01:03Z",
+      "title": "Merge branch 'kdh' into middle",
+      "parents": [
+        "ab5e1768d170813a26a282aaa828f4b0c03cc695",
+        "546395fd2466afb317ddd86c69d07ab64f6d3f66"
+      ]
+    },
+    {
+      "sha": "ab5e1768d170813a26a282aaa828f4b0c03cc695",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/ab5e1768d170813a26a282aaa828f4b0c03cc695",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T06:56:13Z",
+      "committedAt": "2025-07-02T06:56:13Z",
+      "title": "김동환 제외 백업 1",
+      "parents": [
+        "354650ccb31754ac261fff63b6996ae980b84ccd"
+      ]
+    },
+    {
+      "sha": "546395fd2466afb317ddd86c69d07ab64f6d3f66",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/546395fd2466afb317ddd86c69d07ab64f6d3f66",
+      "authorName": "kdhwan",
+      "githubLogin": "kehe12",
+      "authoredAt": "2025-07-02T06:52:45Z",
+      "committedAt": "2025-07-02T06:52:45Z",
+      "title": "20250702 - 1",
+      "parents": [
+        "f85e19e57b56e3ae81b05c3acc1ec8bbf44fe865"
+      ]
+    },
+    {
+      "sha": "354650ccb31754ac261fff63b6996ae980b84ccd",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/354650ccb31754ac261fff63b6996ae980b84ccd",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-07-02T06:45:33Z",
+      "committedAt": "2025-07-02T06:45:33Z",
+      "title": "Merge branch 'khg-2' into middle",
+      "parents": [
+        "1f55e46adc27f579cc75c39787b83a02c95f2883",
+        "7fd5b020bd56675e4cd0e185a383930ce9576e8c"
+      ]
+    },
+    {
+      "sha": "7fd5b020bd56675e4cd0e185a383930ce9576e8c",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/7fd5b020bd56675e4cd0e185a383930ce9576e8c",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-02T06:33:52Z",
+      "committedAt": "2025-07-02T06:33:52Z",
+      "title": "250702",
+      "parents": [
+        "d20616facaa872491e151286ae997aba3aaff1ec"
+      ]
+    },
+    {
+      "sha": "1f55e46adc27f579cc75c39787b83a02c95f2883",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/1f55e46adc27f579cc75c39787b83a02c95f2883",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-02T06:33:48Z",
+      "committedAt": "2025-07-02T06:33:48Z",
+      "title": "250702",
+      "parents": [
+        "0a31ef8b64b2d2c99b04420872efe6650352ad50"
+      ]
+    },
+    {
+      "sha": "0a31ef8b64b2d2c99b04420872efe6650352ad50",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/0a31ef8b64b2d2c99b04420872efe6650352ad50",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-02T05:40:52Z",
+      "committedAt": "2025-07-02T05:40:52Z",
+      "title": "250702",
+      "parents": [
+        "4e9b493e2ff7dd4ae161414deedec2737ebbe1ae"
+      ]
+    },
+    {
+      "sha": "f85e19e57b56e3ae81b05c3acc1ec8bbf44fe865",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/f85e19e57b56e3ae81b05c3acc1ec8bbf44fe865",
+      "authorName": "kdhwan",
+      "githubLogin": "kehe12",
+      "authoredAt": "2025-07-02T04:56:27Z",
+      "committedAt": "2025-07-02T04:56:27Z",
+      "title": "20250702",
+      "parents": [
+        "d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2"
+      ]
+    },
+    {
+      "sha": "4e9b493e2ff7dd4ae161414deedec2737ebbe1ae",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/4e9b493e2ff7dd4ae161414deedec2737ebbe1ae",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-01T17:28:02Z",
+      "committedAt": "2025-07-01T17:28:02Z",
+      "title": "250702",
+      "parents": [
+        "9ee59a37a784055c3857b78c6b0da0d8f6dfb9ed"
+      ]
+    },
+    {
+      "sha": "d20616facaa872491e151286ae997aba3aaff1ec",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/d20616facaa872491e151286ae997aba3aaff1ec",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-01T10:50:23Z",
+      "committedAt": "2025-07-01T10:50:23Z",
+      "title": "250701-2",
+      "parents": [
+        "423fc7979a6526601f66d8d00de7de4455a52f47"
+      ]
+    },
+    {
+      "sha": "423fc7979a6526601f66d8d00de7de4455a52f47",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/423fc7979a6526601f66d8d00de7de4455a52f47",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-01T06:15:29Z",
+      "committedAt": "2025-07-01T06:15:29Z",
+      "title": "250701",
+      "parents": [
+        "7e0378004ec37953b72a3a447dc514bc94a33472"
+      ]
+    },
+    {
+      "sha": "7e0378004ec37953b72a3a447dc514bc94a33472",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/7e0378004ec37953b72a3a447dc514bc94a33472",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-01T06:15:14Z",
+      "committedAt": "2025-07-01T06:15:14Z",
+      "title": "250701",
+      "parents": [
+        "2cfb6832b38cb1a25132c3b45cd5eeef64157405"
+      ]
+    },
+    {
+      "sha": "9ee59a37a784055c3857b78c6b0da0d8f6dfb9ed",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/9ee59a37a784055c3857b78c6b0da0d8f6dfb9ed",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-01T00:24:44Z",
+      "committedAt": "2025-07-01T00:24:44Z",
+      "title": "Merge branch 'main' into kmg",
+      "parents": [
+        "2ba48e3f0247b4c24eac864df8e77c9866ff54af",
+        "e4ddbb5db208715ac5322fe6d6bd32fc4aa2328c"
+      ]
+    },
+    {
+      "sha": "2ba48e3f0247b4c24eac864df8e77c9866ff54af",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2ba48e3f0247b4c24eac864df8e77c9866ff54af",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-01T00:24:06Z",
+      "committedAt": "2025-07-01T00:24:06Z",
+      "title": "250701",
+      "parents": [
+        "97cd93ddfd936b5d7bcc73a85b3f6d9a923f3a59"
+      ]
+    },
+    {
+      "sha": "97cd93ddfd936b5d7bcc73a85b3f6d9a923f3a59",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/97cd93ddfd936b5d7bcc73a85b3f6d9a923f3a59",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-01T00:21:35Z",
+      "committedAt": "2025-07-01T00:21:35Z",
+      "title": "250701",
+      "parents": [
+        "67f6dc22e9969a788e192abd22a1322239e3dca0"
+      ]
+    },
+    {
+      "sha": "67f6dc22e9969a788e192abd22a1322239e3dca0",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/67f6dc22e9969a788e192abd22a1322239e3dca0",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-07-01T00:16:38Z",
+      "committedAt": "2025-07-01T00:16:38Z",
+      "title": "250701",
+      "parents": [
+        "fb8ece22bdca52ea560df0122aaf4a3bfe6cade5"
+      ]
+    },
+    {
+      "sha": "2cfb6832b38cb1a25132c3b45cd5eeef64157405",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2cfb6832b38cb1a25132c3b45cd5eeef64157405",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-01T00:05:18Z",
+      "committedAt": "2025-07-01T00:05:18Z",
+      "title": "Merge branch 'main' into khg",
+      "parents": [
+        "1d85b859466cc43ae9b93e7d8746350ee0e7d444",
+        "e4ddbb5db208715ac5322fe6d6bd32fc4aa2328c"
+      ]
+    },
+    {
+      "sha": "1d85b859466cc43ae9b93e7d8746350ee0e7d444",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/1d85b859466cc43ae9b93e7d8746350ee0e7d444",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-07-01T00:04:23Z",
+      "committedAt": "2025-07-01T00:04:23Z",
+      "title": "250701",
+      "parents": [
+        "f11891a32b123f25380319d09228d0ba564f9da2"
+      ]
+    },
+    {
+      "sha": "e4ddbb5db208715ac5322fe6d6bd32fc4aa2328c",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e4ddbb5db208715ac5322fe6d6bd32fc4aa2328c",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T17:18:21Z",
+      "committedAt": "2025-06-30T17:18:21Z",
+      "title": "ADD MEMBER step 1",
+      "parents": [
+        "fec2f12c4c87c3a3248c2826ffae633bff393c85"
+      ]
+    },
+    {
+      "sha": "fec2f12c4c87c3a3248c2826ffae633bff393c85",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/fec2f12c4c87c3a3248c2826ffae633bff393c85",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T16:00:12Z",
+      "committedAt": "2025-06-30T16:00:12Z",
+      "title": "check level 3",
+      "parents": [
+        "e1022e426be48b9acff3a71511320772a4365b8a"
+      ]
+    },
+    {
+      "sha": "e1022e426be48b9acff3a71511320772a4365b8a",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e1022e426be48b9acff3a71511320772a4365b8a",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T14:09:16Z",
+      "committedAt": "2025-06-30T14:09:16Z",
+      "title": "check level 2",
+      "parents": [
+        "0500b91b6efb4de028294585cdf31000c9873123"
+      ]
+    },
+    {
+      "sha": "0500b91b6efb4de028294585cdf31000c9873123",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/0500b91b6efb4de028294585cdf31000c9873123",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T12:58:08Z",
+      "committedAt": "2025-06-30T12:58:08Z",
+      "title": "check level 1",
+      "parents": [
+        "d0e0af3a242edc111fb968dc2daec1d67fb6750e"
+      ]
+    },
+    {
+      "sha": "d0e0af3a242edc111fb968dc2daec1d67fb6750e",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/d0e0af3a242edc111fb968dc2daec1d67fb6750e",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T12:06:11Z",
+      "committedAt": "2025-06-30T12:06:11Z",
+      "title": "Merge branch 'kmg' into middle",
+      "parents": [
+        "3a483738847af92e7abbf9d40a0c1ff27d8624d0",
+        "fb8ece22bdca52ea560df0122aaf4a3bfe6cade5"
+      ]
+    },
+    {
+      "sha": "3a483738847af92e7abbf9d40a0c1ff27d8624d0",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/3a483738847af92e7abbf9d40a0c1ff27d8624d0",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T12:04:12Z",
+      "committedAt": "2025-06-30T12:04:12Z",
+      "title": "controller submit",
+      "parents": [
+        "7fd03c45615f3479c0b10b3b13ebcaeed3ee0a18"
+      ]
+    },
+    {
+      "sha": "fb8ece22bdca52ea560df0122aaf4a3bfe6cade5",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/fb8ece22bdca52ea560df0122aaf4a3bfe6cade5",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-30T12:03:06Z",
+      "committedAt": "2025-06-30T12:03:06Z",
+      "title": "250630_2",
+      "parents": [
+        "8cc1ae8895a84fdc99e84b17ba93f0dd49cc7605"
+      ]
+    },
+    {
+      "sha": "7fd03c45615f3479c0b10b3b13ebcaeed3ee0a18",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/7fd03c45615f3479c0b10b3b13ebcaeed3ee0a18",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T12:00:38Z",
+      "committedAt": "2025-06-30T12:00:38Z",
+      "title": "Merge branch 'khg' into middle",
+      "parents": [
+        "c043c1c6f08fc0e9168c34e82dacde45429f09dd",
+        "f11891a32b123f25380319d09228d0ba564f9da2"
+      ]
+    },
+    {
+      "sha": "8cc1ae8895a84fdc99e84b17ba93f0dd49cc7605",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/8cc1ae8895a84fdc99e84b17ba93f0dd49cc7605",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-30T11:39:34Z",
+      "committedAt": "2025-06-30T11:39:34Z",
+      "title": "250630_2",
+      "parents": [
+        "44a4adf53ec7f8abe9f6f5657eef952db4aac08e"
+      ]
+    },
+    {
+      "sha": "f11891a32b123f25380319d09228d0ba564f9da2",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/f11891a32b123f25380319d09228d0ba564f9da2",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-30T11:37:30Z",
+      "committedAt": "2025-06-30T11:37:30Z",
+      "title": "250630",
+      "parents": [
+        "99ff54e8ffd5fced85337d4f220fedc9dfb982ee"
+      ]
+    },
+    {
+      "sha": "99ff54e8ffd5fced85337d4f220fedc9dfb982ee",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/99ff54e8ffd5fced85337d4f220fedc9dfb982ee",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-30T11:37:13Z",
+      "committedAt": "2025-06-30T11:37:13Z",
+      "title": "250630",
+      "parents": [
+        "6c3dbf99cffd3844caa9d15f18fb72a3bce40724"
+      ]
+    },
+    {
+      "sha": "c043c1c6f08fc0e9168c34e82dacde45429f09dd",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/c043c1c6f08fc0e9168c34e82dacde45429f09dd",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T11:31:02Z",
+      "committedAt": "2025-06-30T11:31:02Z",
+      "title": "250630",
+      "parents": [
+        "8a515c9ff41d7fa06a4b1b3fb8c6f5fb24763029"
+      ]
+    },
+    {
+      "sha": "8a515c9ff41d7fa06a4b1b3fb8c6f5fb24763029",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/8a515c9ff41d7fa06a4b1b3fb8c6f5fb24763029",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T02:35:38Z",
+      "committedAt": "2025-06-30T02:35:38Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2"
+      ]
+    },
+    {
+      "sha": "44a4adf53ec7f8abe9f6f5657eef952db4aac08e",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/44a4adf53ec7f8abe9f6f5657eef952db4aac08e",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-30T02:19:33Z",
+      "committedAt": "2025-06-30T02:19:33Z",
+      "title": "Merge branch 'main' into kmg",
+      "parents": [
+        "e80b8a1359e6149c6e0c09630fd3a3f0e8e6eb92",
+        "d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2"
+      ]
+    },
+    {
+      "sha": "e80b8a1359e6149c6e0c09630fd3a3f0e8e6eb92",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e80b8a1359e6149c6e0c09630fd3a3f0e8e6eb92",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-30T02:18:53Z",
+      "committedAt": "2025-06-30T02:18:53Z",
+      "title": "250630",
+      "parents": [
+        "24fcef0982e532633f9645801796452e9fa06e4d"
+      ]
+    },
+    {
+      "sha": "24fcef0982e532633f9645801796452e9fa06e4d",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/24fcef0982e532633f9645801796452e9fa06e4d",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-30T02:18:47Z",
+      "committedAt": "2025-06-30T02:18:47Z",
+      "title": "250630",
+      "parents": [
+        "d7ad2d1ea66f44226dd276bb98d3173b8012301f"
+      ]
+    },
+    {
+      "sha": "6c3dbf99cffd3844caa9d15f18fb72a3bce40724",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/6c3dbf99cffd3844caa9d15f18fb72a3bce40724",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-30T02:18:12Z",
+      "committedAt": "2025-06-30T02:18:12Z",
+      "title": "Merge branch 'main' into khg",
+      "parents": [
+        "445d5885fe55fdf2383217e603c0e060ee9b77d1",
+        "d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2"
+      ]
+    },
+    {
+      "sha": "445d5885fe55fdf2383217e603c0e060ee9b77d1",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/445d5885fe55fdf2383217e603c0e060ee9b77d1",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-30T02:17:29Z",
+      "committedAt": "2025-06-30T02:17:29Z",
+      "title": "250630",
+      "parents": [
+        "b1941284bde00299eff7e2693411ae03cdcd4940"
+      ]
+    },
+    {
+      "sha": "b1941284bde00299eff7e2693411ae03cdcd4940",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/b1941284bde00299eff7e2693411ae03cdcd4940",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-30T02:17:17Z",
+      "committedAt": "2025-06-30T02:17:17Z",
+      "title": "250630",
+      "parents": [
+        "c5502c15b4cf74bb949a2f8be2f49b6b9bac9e66"
+      ]
+    },
+    {
+      "sha": "d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/d3aafa4b0dbd6ad283e85eaa33e3e865db02f6c2",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-30T01:58:14Z",
+      "committedAt": "2025-06-30T01:58:14Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "90325a2890f2c39e8bc62bfbed192ccc6e966158"
+      ]
+    },
+    {
+      "sha": "90325a2890f2c39e8bc62bfbed192ccc6e966158",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/90325a2890f2c39e8bc62bfbed192ccc6e966158",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T16:33:42Z",
+      "committedAt": "2025-06-29T16:33:42Z",
+      "title": "controller submit",
+      "parents": [
+        "bd9d395e6c8597a83f74e0297b1a1822f748d391"
+      ]
+    },
+    {
+      "sha": "d7ad2d1ea66f44226dd276bb98d3173b8012301f",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/d7ad2d1ea66f44226dd276bb98d3173b8012301f",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-29T13:12:48Z",
+      "committedAt": "2025-06-29T13:12:48Z",
+      "title": "250629",
+      "parents": [
+        "6055a7862c1392871638bd1596627826d1266e5f"
+      ]
+    },
+    {
+      "sha": "6055a7862c1392871638bd1596627826d1266e5f",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/6055a7862c1392871638bd1596627826d1266e5f",
+      "authorName": "kimmingyeong",
+      "githubLogin": null,
+      "authoredAt": "2025-06-29T13:09:40Z",
+      "committedAt": "2025-06-29T13:09:40Z",
+      "title": "250629",
+      "parents": [
+        "33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7"
+      ]
+    },
+    {
+      "sha": "bd9d395e6c8597a83f74e0297b1a1822f748d391",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/bd9d395e6c8597a83f74e0297b1a1822f748d391",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T12:28:38Z",
+      "committedAt": "2025-06-29T12:28:38Z",
+      "title": "dao complete",
+      "parents": [
+        "a82ac23b7f574599dd476a0a69b1a89582fe8ff4"
+      ]
+    },
+    {
+      "sha": "a82ac23b7f574599dd476a0a69b1a89582fe8ff4",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a82ac23b7f574599dd476a0a69b1a89582fe8ff4",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T11:53:49Z",
+      "committedAt": "2025-06-29T11:53:49Z",
+      "title": "sql_update to lbm",
+      "parents": [
+        "dd377d383ad1b002247ea1d5e864f29ec4083fc3"
+      ]
+    },
+    {
+      "sha": "dd377d383ad1b002247ea1d5e864f29ec4083fc3",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/dd377d383ad1b002247ea1d5e864f29ec4083fc3",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T11:53:39Z",
+      "committedAt": "2025-06-29T11:53:39Z",
+      "title": "sql_update to lbm",
+      "parents": [
+        "e3855b94eccd25eb452c9399da297b537b352a87"
+      ]
+    },
+    {
+      "sha": "c5502c15b4cf74bb949a2f8be2f49b6b9bac9e66",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/c5502c15b4cf74bb949a2f8be2f49b6b9bac9e66",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-29T05:25:30Z",
+      "committedAt": "2025-06-29T05:25:30Z",
+      "title": "250629",
+      "parents": [
+        "b37f4cb62c1add5f143292b118af6880a3362091"
+      ]
+    },
+    {
+      "sha": "e3855b94eccd25eb452c9399da297b537b352a87",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e3855b94eccd25eb452c9399da297b537b352a87",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:54:54Z",
+      "committedAt": "2025-06-29T04:54:54Z",
+      "title": "Merge branch 'main' into lbm",
+      "parents": [
+        "e89c5f7710e853fe6f7685583a31c07abafcfe31",
+        "a2c761bd4a4d8082709669dce36114ddb23a8390"
+      ]
+    },
+    {
+      "sha": "e89c5f7710e853fe6f7685583a31c07abafcfe31",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/e89c5f7710e853fe6f7685583a31c07abafcfe31",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:50:18Z",
+      "committedAt": "2025-06-29T04:50:18Z",
+      "title": "Merge branch 'khg' into middleware",
+      "parents": [
+        "22eb28141e32e24e92370a18c481d1f1822636d3",
+        "b37f4cb62c1add5f143292b118af6880a3362091"
+      ]
+    },
+    {
+      "sha": "22eb28141e32e24e92370a18c481d1f1822636d3",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/22eb28141e32e24e92370a18c481d1f1822636d3",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:46:10Z",
+      "committedAt": "2025-06-29T04:46:10Z",
+      "title": "sql_update to lbm",
+      "parents": [
+        "a10617719f6ac6575908f19205fcad83ab66e07e"
+      ]
+    },
+    {
+      "sha": "a10617719f6ac6575908f19205fcad83ab66e07e",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a10617719f6ac6575908f19205fcad83ab66e07e",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:29:23Z",
+      "committedAt": "2025-06-29T04:29:23Z",
+      "title": "Merge branch 'middleware' into lbm",
+      "parents": [
+        "ea45c15ce0f0a57ca8db0ddce9d63bc6099d23ab",
+        "a1a96de78e59f7ab15e98f6fe635d3637fd3d78d"
+      ]
+    },
+    {
+      "sha": "a1a96de78e59f7ab15e98f6fe635d3637fd3d78d",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a1a96de78e59f7ab15e98f6fe635d3637fd3d78d",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:27:21Z",
+      "committedAt": "2025-06-29T04:27:21Z",
+      "title": "Merge remote-tracking branch 'origin/middleware' into middleware",
+      "parents": [
+        "9395d9adcbee5354d084dfe02bdf1b163a997a3a",
+        "a99b7ab6d36814ccd05408ea711ab88ff28dca19"
+      ]
+    },
+    {
+      "sha": "ea45c15ce0f0a57ca8db0ddce9d63bc6099d23ab",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/ea45c15ce0f0a57ca8db0ddce9d63bc6099d23ab",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-29T04:25:34Z",
+      "committedAt": "2025-06-29T04:25:34Z",
+      "title": "sql_update",
+      "parents": [
+        "1593ceb1f7f36e1f908099a290aaaf14626736d4"
+      ]
+    },
+    {
+      "sha": "9395d9adcbee5354d084dfe02bdf1b163a997a3a",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/9395d9adcbee5354d084dfe02bdf1b163a997a3a",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T08:04:56Z",
+      "committedAt": "2025-06-29T04:25:05Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "2587d2c6243ec473ac32f3057ff439c9971e6abf"
+      ]
+    },
+    {
+      "sha": "2587d2c6243ec473ac32f3057ff439c9971e6abf",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2587d2c6243ec473ac32f3057ff439c9971e6abf",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T07:05:43Z",
+      "committedAt": "2025-06-29T04:25:05Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "c58f7df595c07061d82af5fbfad3edf019fd6469"
+      ]
+    },
+    {
+      "sha": "c58f7df595c07061d82af5fbfad3edf019fd6469",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/c58f7df595c07061d82af5fbfad3edf019fd6469",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T06:18:21Z",
+      "committedAt": "2025-06-29T04:25:05Z",
+      "title": "멤버 페이지 구현",
+      "parents": [
+        "dccd931e143898583c1638f9b4f2c9cc05e4fb88"
+      ]
+    },
+    {
+      "sha": "dccd931e143898583c1638f9b4f2c9cc05e4fb88",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/dccd931e143898583c1638f9b4f2c9cc05e4fb88",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T08:31:00Z",
+      "committedAt": "2025-06-29T04:25:05Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "fb9a32ec669b606c3092b2249226d7b2b0dc53a8"
+      ]
+    },
+    {
+      "sha": "fb9a32ec669b606c3092b2249226d7b2b0dc53a8",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/fb9a32ec669b606c3092b2249226d7b2b0dc53a8",
+      "authorName": "kdhwan",
+      "githubLogin": "kehe12",
+      "authoredAt": "2025-06-26T08:23:42Z",
+      "committedAt": "2025-06-29T04:25:05Z",
+      "title": "send",
+      "parents": [
+        "1593ceb1f7f36e1f908099a290aaaf14626736d4"
+      ]
+    },
+    {
+      "sha": "a2c761bd4a4d8082709669dce36114ddb23a8390",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a2c761bd4a4d8082709669dce36114ddb23a8390",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T08:05:39Z",
+      "committedAt": "2025-06-27T08:05:39Z",
+      "title": "Merge branch 'khg' into middleware",
+      "parents": [
+        "a99b7ab6d36814ccd05408ea711ab88ff28dca19",
+        "0fb68b072abc21fcd83cc8a52ac93f7aa77664d3"
+      ]
+    },
+    {
+      "sha": "0fb68b072abc21fcd83cc8a52ac93f7aa77664d3",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/0fb68b072abc21fcd83cc8a52ac93f7aa77664d3",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T08:05:18Z",
+      "committedAt": "2025-06-27T08:05:18Z",
+      "title": "Merge remote-tracking branch 'origin/khg' into khg",
+      "parents": [
+        "a42d5f62a90782ae7a5d8800982ffe914d399d57",
+        "b37f4cb62c1add5f143292b118af6880a3362091"
+      ]
+    },
+    {
+      "sha": "a99b7ab6d36814ccd05408ea711ab88ff28dca19",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a99b7ab6d36814ccd05408ea711ab88ff28dca19",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T08:04:56Z",
+      "committedAt": "2025-06-27T08:04:56Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "60ddaf4032b4cb991bc77e821b4364416edbd61c"
+      ]
+    },
+    {
+      "sha": "a42d5f62a90782ae7a5d8800982ffe914d399d57",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a42d5f62a90782ae7a5d8800982ffe914d399d57",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-27T07:18:12Z",
+      "committedAt": "2025-06-27T08:03:37Z",
+      "title": "250627ss",
+      "parents": [
+        "25f19629807c7858983996ae10e03368ee7b71a7"
+      ]
+    },
+    {
+      "sha": "25f19629807c7858983996ae10e03368ee7b71a7",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/25f19629807c7858983996ae10e03368ee7b71a7",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-27T07:18:12Z",
+      "committedAt": "2025-06-27T08:02:27Z",
+      "title": "250627_rr",
+      "parents": [
+        "60ddaf4032b4cb991bc77e821b4364416edbd61c"
+      ]
+    },
+    {
+      "sha": "b37f4cb62c1add5f143292b118af6880a3362091",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/b37f4cb62c1add5f143292b118af6880a3362091",
+      "authorName": "gimhyeong-gon",
+      "githubLogin": "gudrhs8304",
+      "authoredAt": "2025-06-27T07:18:12Z",
+      "committedAt": "2025-06-27T07:18:12Z",
+      "title": "250627",
+      "parents": [
+        "33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7"
+      ]
+    },
+    {
+      "sha": "60ddaf4032b4cb991bc77e821b4364416edbd61c",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/60ddaf4032b4cb991bc77e821b4364416edbd61c",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T07:05:43Z",
+      "committedAt": "2025-06-27T07:05:43Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "441c7633c611b65fb43b83359549087bcfad3770"
+      ]
+    },
+    {
+      "sha": "441c7633c611b65fb43b83359549087bcfad3770",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/441c7633c611b65fb43b83359549087bcfad3770",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-27T06:18:21Z",
+      "committedAt": "2025-06-27T06:18:21Z",
+      "title": "멤버 페이지 구현",
+      "parents": [
+        "2ebcf2ea3e710759a8e6928d7c05861953a5c3a7"
+      ]
+    },
+    {
+      "sha": "2ebcf2ea3e710759a8e6928d7c05861953a5c3a7",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2ebcf2ea3e710759a8e6928d7c05861953a5c3a7",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T08:31:00Z",
+      "committedAt": "2025-06-26T08:31:00Z",
+      "title": "kdh 커밋 후 내용 수정",
+      "parents": [
+        "ca9463eec813d5df389a6c7edfad444528b4c955"
+      ]
+    },
+    {
+      "sha": "ca9463eec813d5df389a6c7edfad444528b4c955",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/ca9463eec813d5df389a6c7edfad444528b4c955",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T08:29:33Z",
+      "committedAt": "2025-06-26T08:29:33Z",
+      "title": "Merge branch 'kdh' into middleware",
+      "parents": [
+        "d814b923a162e134c26043ee571fd343006f3c91",
+        "02dadc3762d9249e5858bca68a3d58e2cef3b749"
+      ]
+    },
+    {
+      "sha": "02dadc3762d9249e5858bca68a3d58e2cef3b749",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/02dadc3762d9249e5858bca68a3d58e2cef3b749",
+      "authorName": "kdhwan",
+      "githubLogin": "kehe12",
+      "authoredAt": "2025-06-26T08:23:42Z",
+      "committedAt": "2025-06-26T08:23:42Z",
+      "title": "send",
+      "parents": [
+        "364df01dd02ea160fc237f13071f5b2e8fc7a104"
+      ]
+    },
+    {
+      "sha": "d814b923a162e134c26043ee571fd343006f3c91",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/d814b923a162e134c26043ee571fd343006f3c91",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:43:26Z",
+      "committedAt": "2025-06-26T07:50:28Z",
+      "title": "테스트 폴더 삭제",
+      "parents": [
+        "364df01dd02ea160fc237f13071f5b2e8fc7a104"
+      ]
+    },
+    {
+      "sha": "1593ceb1f7f36e1f908099a290aaaf14626736d4",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/1593ceb1f7f36e1f908099a290aaaf14626736d4",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:43:26Z",
+      "committedAt": "2025-06-26T07:43:26Z",
+      "title": "테스트 폴더 삭제",
+      "parents": [
+        "31b751b5739a81ab36597b4d44d211734ab95bfd"
+      ]
+    },
+    {
+      "sha": "364df01dd02ea160fc237f13071f5b2e8fc7a104",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/364df01dd02ea160fc237f13071f5b2e8fc7a104",
+      "authorName": "Nodabp",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:39:19Z",
+      "committedAt": "2025-06-26T07:39:19Z",
+      "title": "Merge pull request #2 from Nodabp/admin",
+      "parents": [
+        "082aea8f6fff0e69cedab730903b53394501fb73",
+        "31b751b5739a81ab36597b4d44d211734ab95bfd"
+      ]
+    },
+    {
+      "sha": "31b751b5739a81ab36597b4d44d211734ab95bfd",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/31b751b5739a81ab36597b4d44d211734ab95bfd",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:21:02Z",
+      "committedAt": "2025-06-26T07:21:02Z",
+      "title": "lbm work 06 25",
+      "parents": [
+        "002c266108c219833607a2ff09e40e7c22dee6f8"
+      ]
+    },
+    {
+      "sha": "082aea8f6fff0e69cedab730903b53394501fb73",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/082aea8f6fff0e69cedab730903b53394501fb73",
+      "authorName": "Nodabp",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:20:24Z",
+      "committedAt": "2025-06-26T07:20:24Z",
+      "title": "Merge pull request #1 from Nodabp/admin",
+      "parents": [
+        "33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7",
+        "002c266108c219833607a2ff09e40e7c22dee6f8"
+      ]
+    },
+    {
+      "sha": "002c266108c219833607a2ff09e40e7c22dee6f8",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/002c266108c219833607a2ff09e40e7c22dee6f8",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T07:18:22Z",
+      "committedAt": "2025-06-26T07:18:22Z",
+      "title": "lbm work 06 25",
+      "parents": [
+        "33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7"
+      ]
+    },
+    {
+      "sha": "33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/33e2fbbc8f0ba3031b7a4fe1eb15fa411a6ca7e7",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-26T06:56:13Z",
+      "committedAt": "2025-06-26T06:56:13Z",
+      "title": "lbm work 06 25",
+      "parents": [
+        "cc3d15eec172eecd046534385b5e771d7287c376"
+      ]
+    },
+    {
+      "sha": "cc3d15eec172eecd046534385b5e771d7287c376",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/cc3d15eec172eecd046534385b5e771d7287c376",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-25T05:25:06Z",
+      "committedAt": "2025-06-25T05:25:06Z",
+      "title": "lbm work 06 25",
+      "parents": [
+        "a4dd2be373a7a8cbd129729ebecf69c82afa766d"
+      ]
+    },
+    {
+      "sha": "a4dd2be373a7a8cbd129729ebecf69c82afa766d",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a4dd2be373a7a8cbd129729ebecf69c82afa766d",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-24T23:46:29Z",
+      "committedAt": "2025-06-24T23:46:29Z",
+      "title": "lbm work",
+      "parents": [
+        "308fc99a6ada9b391456d5ede6a47b37fc20c6c6"
+      ]
+    },
+    {
+      "sha": "308fc99a6ada9b391456d5ede6a47b37fc20c6c6",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/308fc99a6ada9b391456d5ede6a47b37fc20c6c6",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-24T16:31:31Z",
+      "committedAt": "2025-06-24T16:31:31Z",
+      "title": "setup ver1",
+      "parents": [
+        "a879f93739cd8e110ec2d9f9c103a51a18b92464"
+      ]
+    },
+    {
+      "sha": "a879f93739cd8e110ec2d9f9c103a51a18b92464",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/a879f93739cd8e110ec2d9f9c103a51a18b92464",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-24T14:40:02Z",
+      "committedAt": "2025-06-24T14:40:02Z",
+      "title": "temp update",
+      "parents": [
+        "2ffcc98979ea756014fc7d007c8d834b34807226"
+      ]
+    },
+    {
+      "sha": "2ffcc98979ea756014fc7d007c8d834b34807226",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2ffcc98979ea756014fc7d007c8d834b34807226",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-24T14:33:46Z",
+      "committedAt": "2025-06-24T14:33:46Z",
+      "title": "reset packpage",
+      "parents": [
+        "2162257244bb727260f52ec6c4b6dbed36cb77ac"
+      ]
+    },
+    {
+      "sha": "2162257244bb727260f52ec6c4b6dbed36cb77ac",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2162257244bb727260f52ec6c4b6dbed36cb77ac",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-23T16:45:29Z",
+      "committedAt": "2025-06-23T16:45:29Z",
+      "title": "mock up test page upload",
+      "parents": [
+        "4a581993d2dbe3d94c7b253520d7f3055c1688b0"
+      ]
+    },
+    {
+      "sha": "4a581993d2dbe3d94c7b253520d7f3055c1688b0",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/4a581993d2dbe3d94c7b253520d7f3055c1688b0",
+      "authorName": "LBMDT",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-23T16:32:50Z",
+      "committedAt": "2025-06-23T16:32:50Z",
+      "title": "mock up test page upload",
+      "parents": [
+        "2c605b2bf257cae1798bcfcaae2cf91f5b0f9027"
+      ]
+    },
+    {
+      "sha": "2c605b2bf257cae1798bcfcaae2cf91f5b0f9027",
+      "url": "https://github.com/Nodabp/koreaitParkingSystem/commit/2c605b2bf257cae1798bcfcaae2cf91f5b0f9027",
+      "authorName": "byeongmin",
+      "githubLogin": "Nodabp",
+      "authoredAt": "2025-06-23T08:46:59Z",
+      "committedAt": "2025-06-23T08:46:59Z",
+      "title": "lbm work",
+      "parents": []
+    }
+  ],
+  "branches": [
+    {
+      "name": "kdh",
+      "sha": "c6984f19df5d6e981fb03388f1c5420a23dbe4c1"
+    },
+    {
+      "name": "kdh2",
+      "sha": "0b0cdc62ecec5bcfb3f699c5290fc8139d50d587"
+    },
+    {
+      "name": "khg",
+      "sha": "21088e7f16699338db63ba8d12a0d0f00ef8f2f7"
+    },
+    {
+      "name": "khg-2",
+      "sha": "cbd3e930f317bbdb780c64588f0c06287d3d49cd"
+    },
+    {
+      "name": "kmg",
+      "sha": "1d23906a5c47fbbb15e9dcd40809d79b53c12874"
+    },
+    {
+      "name": "kmg2",
+      "sha": "49445e46903f990c6f2f18817a4d7d6470425aae"
+    },
+    {
+      "name": "lbm",
+      "sha": "a6a3e7bfa1bd8a4541eb6ba1a1c41a17e7719764"
+    },
+    {
+      "name": "main",
+      "sha": "256bbf5f01c4fad08e8e1e1042f29b5b66980c73"
+    },
+    {
+      "name": "middle",
+      "sha": "681934a03145b80f0a24fc1246357d3ef0f208c2"
+    }
+  ]
+}

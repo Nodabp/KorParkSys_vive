@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.korpark.FeeCalculatorTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-07T14:13:04" hostname="buildkitsandbox" time="0.065">
+  <properties/>
+  <testcase name="discountIsAppliedOnceAfterCap()" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <testcase name="partialMinuteRoundsUp()" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="validPassOverridesCarDiscount()" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="[1] minutes=0, expected=2000" classname="com.korpark.FeeCalculatorTest" time="0.013"/>
+  <testcase name="[2] minutes=30, expected=2000" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="[3] minutes=60, expected=2000" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <testcase name="[4] minutes=61, expected=3000" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <testcase name="[5] minutes=90, expected=3000" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <testcase name="[6] minutes=91, expected=4000" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="[7] minutes=1440, expected=15000" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <testcase name="[8] minutes=1441, expected=17000" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="[9] minutes=2880, expected=30000" classname="com.korpark.FeeCalculatorTest" time="0.0"/>
+  <testcase name="[10] minutes=2881, expected=32000" classname="com.korpark.FeeCalculatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

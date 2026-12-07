@@ -1,0 +1,59 @@
+{
+  "capturedOn": "2026-12-07",
+  "timezone": "Asia/Seoul",
+  "format": "JPEG",
+  "temporaryViewportOverridesReset": true,
+  "sourceFilesUnchanged": 119,
+  "captures": [
+    {
+      "file": "01-login.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "02-dashboard.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "03-operations.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "04-checkout.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "05-history.jpg",
+      "width": 781,
+      "height": 891
+    },
+    {
+      "file": "06-members.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "07-settings.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "08-membership-checkout.jpg",
+      "width": 1265,
+      "height": 712
+    },
+    {
+      "file": "09-mobile-dashboard.jpg",
+      "width": 375,
+      "height": 812
+    },
+    {
+      "file": "10-dashboard-comparison-781.jpg",
+      "width": 766,
+      "height": 874
+    }
+  ]
+}

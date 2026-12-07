@@ -1,0 +1,30 @@
+name: korpark-baseline
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: korpark
+      MARIADB_USER: korpark
+      MARIADB_PASSWORD: baseline-local-only
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      TZ: Asia/Seoul
+    volumes:
+      - ../../src/main/DB/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../../src/main/DB/sample-data.sql:/docker-entrypoint-initdb.d/02-sample-data.sql:ro
+      - ./demo-data.sql:/docker-entrypoint-initdb.d/03-demo-data.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  web:
+    build:
+      context: ../..
+      dockerfile: tools/baseline/Dockerfile
+    ports:
+      - "127.0.0.1:18080:8080"
+    environment:
+      TZ: Asia/Seoul
+    depends_on:
+      db:
+        condition: service_healthy

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.korpark.ConcurrencyTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-07T14:13:04" hostname="buildkitsandbox" time="0.546">
+  <properties/>
+  <testcase name="concurrentDuplicateEntriesReserveOnlyOneSpace()" classname="com.korpark.ConcurrencyTest" time="0.546"/>
+  <system-out><![CDATA[14:13:02.255 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.korpark.ConcurrencyTest]: ConcurrencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:13:02.356 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.korpark.ParkingApplication for test class com.korpark.ConcurrencyTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-07T14:13:02.674Z  INFO 409 --- [korpark-remake] [    Test worker] com.korpark.ConcurrencyTest              : Starting ConcurrencyTest using Java 17.0.11 with PID 409 (started by root in /workspace)
+2026-12-07T14:13:02.675Z  INFO 409 --- [korpark-remake] [    Test worker] com.korpark.ConcurrencyTest              : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T14:13:03.469Z  INFO 409 --- [korpark-remake] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T14:13:03.598Z  INFO 409 --- [korpark-remake] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:concurrency user=SA
+2026-12-07T14:13:03.599Z  INFO 409 --- [korpark-remake] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T14:13:03.792Z  INFO 409 --- [korpark-remake] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-07T14:13:04.318Z  INFO 409 --- [korpark-remake] [    Test worker] com.korpark.ConcurrencyTest              : Started ConcurrencyTest in 1.852 seconds (process running for 2.661)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
